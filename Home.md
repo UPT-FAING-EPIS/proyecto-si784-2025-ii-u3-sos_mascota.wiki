@@ -8,7 +8,7 @@ La app permite:
 - Reportar mascotas **perdidas o encontradas** con imagen, ubicación GPS y descripción.  
 - Recibir **notificaciones automáticas** de avistamientos cercanos.  
 - **Chatear en tiempo real** con otros usuarios.  
-- Utilizar **IA (OpenAI)** para reconocer el tipo de animal.  
+- Utilizar **Modelo Pre entrenado (Tflite)** para reconocer el tipo de animal.  
 - Participar en un sistema de **ranking colaborativo** de usuarios confiables.
 
 ---
