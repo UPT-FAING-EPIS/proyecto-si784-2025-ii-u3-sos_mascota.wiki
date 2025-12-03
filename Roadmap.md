@@ -10,7 +10,7 @@ Actualmente se encuentra en la **versión 2.0.0**.
 |----------|--------|------------------|------------------|---------|
 | **v1.0.0 – MVP Inicial** | 2025-09-10 | Crear la base funcional de la app | • Login y registro con Firebase <br>• Reporte de mascotas perdidas <br>• Visualización en mapa <br>• Carga de imágenes | ✅ Completado |
 | **v2.0.0 – Integración Inteligente (Actual)** | 2025-10-31 | Incorporar IA y comunicación entre usuarios | • Reconocimiento de animales (TFLite) <br>• Chat en tiempo real <br>• Notificaciones push (FCM) <br>• Interfaz moderna | ✅ Completado |
-| **v3.0.0 – Colaborativa Avanzada (Planeada)** | 2025-12-10 | Expandir y desplegar la versión final | • Ranking de usuarios confiables <br>• Panel web con estadísticas <br>• Asistente IA (OpenAI) <br>• Publicación en Play Store / Web | ✅ Completado |
+| **v3.0.0 – Colaborativa Avanzada (Planeada)** | 2025-12-03 | Expandir y desplegar la versión final | • Ranking de usuarios confiables <br>• Panel web con estadísticas <br>• Asistente IA (OpenAI) <br>• Publicación en Play Store / Web | ✅ Completado |
 
 ---
 
