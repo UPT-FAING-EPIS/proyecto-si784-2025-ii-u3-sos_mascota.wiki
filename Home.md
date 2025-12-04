@@ -36,7 +36,7 @@ Desarrollar una aplicación móvil multiplataforma que fomente la **colaboració
 | **Mapa** | Ubicación en tiempo real con Google Maps |
 | **Chat** | Comunicación directa entre usuarios |
 | **Notificaciones** | Alertas automáticas mediante FCM |
-| **IA** | Reconocimiento de animales con OPENAI |
+| **IA** | Reconocimiento de animales con modelo pre entrenado tflite |
 
 ---
 
