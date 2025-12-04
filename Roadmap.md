@@ -9,7 +9,7 @@ Actualmente se encuentra en la **versión 2.0.0**.
 | Versión | Fecha | Objetivo Principal | Entregables Clave | Estado |
 |----------|--------|------------------|------------------|---------|
 | **v1.0.0 – MVP Inicial** | 2025-09-10 | Crear la base funcional de la app | • Login y registro con Firebase <br>• Reporte de mascotas perdidas <br>• Visualización en mapa <br>• Carga de imágenes | ✅ Completado |
-| **v2.0.0 – Integración Inteligente (Actual)** | 2025-10-31 | Incorporar IA y comunicación entre usuarios | • Reconocimiento de animales (TFLite) <br>• Chat en tiempo real <br>• Notificaciones push (FCM) <br>• Interfaz moderna | ✅ Completado |
+| **v2.0.0 – Integración Inteligente ** | 2025-10-31 | Incorporar IA y comunicación entre usuarios | • Reconocimiento de animales (TFLite) <br>• Chat en tiempo real <br>• Notificaciones push (FCM) <br>• Interfaz moderna | ✅ Completado |
 | **v3.0.0 – Colaborativa Avanzada** | 2025-12-03 | Implementacion de recompensa y colaboradores | • Inclusion de colaboradores <br>• Recompensas| ✅ Completado |
 
 ---
