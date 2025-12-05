@@ -1,1 +1,0 @@
-![image](https://github.com/UPT-FAING-EPIS/proyecto-si784-2025-ii-u3-sos_mascota/blob/9fab4e2cbf29e9877c1819062ae9251343e1b57d/media/gpconsole2.png)
