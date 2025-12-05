@@ -12,6 +12,18 @@ La app permite:
 - Participar en un sistema de **ranking colaborativo** de usuarios confiables.
 
 ---
+## 📲 Descarga y Acceso a Pruebas (Android)
+
+Esta aplicación se encuentra en fase de **Prueba Interna en Google Play**. Para descargarla e instalarla en tu dispositivo Android, es necesario seguir estos pasos para obtener los permisos:
+
+1.  **Paso 1: Unirse al Grupo de Testers (Obligatorio)** Primero debes unirte a nuestro grupo de Google para que la Play Store te reconozca como verificador.  
+    🔗 **[Unirse al Grupo de Google - SOS Mascota](https://groups.google.com/g/testers-sos-mascota)** *(Clic en "Unirse al grupo")*
+
+2.  **Paso 2: Descargar desde Google Play** Una vez dentro del grupo, usa este enlace para aceptar la invitación y descargar la app.  
+    🔗 **[Descargar App en Google Play Store](https://play.google.com/apps/testing/com.smii.sosmascota)**
+
+> **Nota:** Si el enlace de descarga muestra un error, asegúrate de haber completado el Paso 1 o abre el enlace en modo incógnito e inicia sesión con la cuenta que uniste al grupo.
+---
 
 ## 🎯 Objetivo General
 
